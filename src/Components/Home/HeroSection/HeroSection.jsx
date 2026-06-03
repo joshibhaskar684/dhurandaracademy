@@ -64,7 +64,7 @@ export default function HeroSection() {
           <div className="hidden md:flex space-x-8 font-medium text-sm tracking-wide text-gray-200">
             <a href="#" className="hover:text-orange-400 transition-colors duration-300">Home</a>
             <a href="#" className="hover:text-orange-400 transition-colors duration-300">Training Programs</a>
-            <a href="#" className="hover:text-orange-400 transition-colors duration-300">About Us</a>
+            <a href="/about" className="hover:text-orange-400 transition-colors duration-300">About Us</a>
             <a href="#" className="hover:text-orange-400 transition-colors duration-300">Contact</a>
           </div>
 
