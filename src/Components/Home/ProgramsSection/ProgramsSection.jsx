@@ -1,5 +1,6 @@
 "use client";
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 
 export default function ProgramsSection() {
   const programs = [
@@ -60,6 +61,17 @@ export default function ProgramsSection() {
             </motion.div>
           ))}
         </div>
+        
+        <motion.div 
+          className="mt-16 text-center"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+        >
+          <Link href="/programs" className="inline-block bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 font-bold py-3 px-8 rounded shadow-sm transition-colors uppercase tracking-wide text-sm">
+            View All Programs
+          </Link>
+        </motion.div>
       </div>
     </section>
   );

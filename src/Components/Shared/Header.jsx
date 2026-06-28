@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { openEnrollModal } from './EnrollModal';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,16 +25,16 @@ export default function Header() {
           </div>
           
           <nav className="hidden md:flex space-x-8">
-            <Link href="#programs" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Programs</Link>
-            <Link href="#features" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Features</Link>
-            <Link href="#seminar" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Free Seminar</Link>
-            <Link href="#faculty" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Faculty</Link>
+            <Link href="/programs" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Programs</Link>
+            <Link href="/faculty" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Faculty</Link>
+            <Link href="/results" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Results</Link>
+            <Link href="/testimonials" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Testimonials</Link>
           </nav>
           
-          <div className="hidden md:flex">
-            <a href="tel:9457425096" className="bg-primary hover:bg-orange-600 text-white px-6 py-2 rounded font-semibold shadow transition-colors text-sm">
+          <div className="hidden md:flex items-center space-x-6">
+            <button onClick={openEnrollModal} className="bg-primary hover:bg-orange-600 text-white px-6 py-2 rounded font-semibold shadow transition-colors text-sm">
               Enroll Now
-            </a>
+            </button>
           </div>
 
           <div className="md:hidden flex items-center">
@@ -60,11 +61,11 @@ export default function Header() {
             className="md:hidden bg-white border-t border-slate-200 overflow-hidden"
           >
             <div className="px-4 pt-2 pb-6 space-y-1 sm:px-6">
-              <Link onClick={() => setIsOpen(false)} href="#programs" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Programs</Link>
-              <Link onClick={() => setIsOpen(false)} href="#features" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Features</Link>
-              <Link onClick={() => setIsOpen(false)} href="#seminar" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Free Seminar</Link>
-              <Link onClick={() => setIsOpen(false)} href="#faculty" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Faculty</Link>
-              <a href="tel:9457425096" className="block mt-4 text-center bg-primary text-white px-6 py-3 rounded font-bold shadow w-full">Enroll Now</a>
+              <Link onClick={() => setIsOpen(false)} href="/programs" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Programs</Link>
+              <Link onClick={() => setIsOpen(false)} href="/faculty" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Faculty</Link>
+              <Link onClick={() => setIsOpen(false)} href="/results" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Results</Link>
+              <Link onClick={() => setIsOpen(false)} href="/testimonials" className="block px-3 py-3 rounded-md text-sm font-semibold text-slate-700 hover:bg-slate-100">Testimonials</Link>
+              <button onClick={(e) => { setIsOpen(false); openEnrollModal(e); }} className="block mt-4 text-center bg-primary text-white px-6 py-3 rounded font-bold shadow w-full">Enroll Now</button>
             </div>
           </motion.div>
         )}

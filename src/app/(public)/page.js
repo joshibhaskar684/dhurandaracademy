@@ -3,6 +3,8 @@ import ProgramsSection from "@/Components/Home/ProgramsSection/ProgramsSection";
 import FeaturesSection from "@/Components/Home/FeaturesSection/FeaturesSection";
 import SeminarSection from "@/Components/Home/SeminarSection/SeminarSection";
 import FacultySection from "@/Components/Home/FacultySection/FacultySection";
+import ResultSection from "@/Components/Home/ResultSection/ResultSection";
+import TestimonialSection from "@/Components/Home/TestimonialSection/TestimonialSection";
 
 export default function Home() {
   return (
@@ -12,6 +14,8 @@ export default function Home() {
       <SeminarSection />
       <FeaturesSection />
       <FacultySection />
+      <ResultSection />
+      <TestimonialSection />
     </>
   );
 }

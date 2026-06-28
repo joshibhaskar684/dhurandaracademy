@@ -1,6 +1,7 @@
 "use client";
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { openEnrollModal } from '../../Shared/EnrollModal';
 
 export default function HeroSection() {
   const containerVariants = {
@@ -42,23 +43,31 @@ export default function HeroSection() {
           </motion.p>
 
           <motion.div variants={itemVariants} className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a href="tel:9457425096" className="w-full sm:w-auto px-8 py-3.5 bg-primary hover:bg-orange-600 text-white rounded font-bold shadow-md transition-colors text-sm uppercase tracking-wide">
-              Register Now
-            </a>
-            <Link href="#seminar" className="w-full sm:w-auto px-8 py-3.5 bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 rounded font-bold shadow-sm transition-colors text-sm uppercase tracking-wide">
-              Free Seminar Details
+            <button onClick={openEnrollModal} className="w-full sm:w-auto px-8 py-3.5 bg-primary hover:bg-orange-600 text-white rounded font-bold shadow-md transition-colors text-sm uppercase tracking-wide">
+              Enroll Now
+            </button>
+            <Link href="/results" className="w-full sm:w-auto px-8 py-3.5 bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 rounded font-bold shadow-sm transition-colors text-sm uppercase tracking-wide">
+              View Results
             </Link>
           </motion.div>
 
-          <motion.div variants={itemVariants} className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 text-left max-w-3xl mx-auto">
-            <div className="pro-card p-6">
-              <h3 className="font-bold text-lg text-slate-900">First 21 Students</h3>
-              <p className="text-slate-600 text-sm mt-1">Get Free Books & Notes immediately upon registration.</p>
-            </div>
-            <div className="pro-card p-6">
-              <h3 className="font-bold text-lg text-slate-900">11 Days Free</h3>
-              <p className="text-slate-600 text-sm mt-1">Scholarship test preparation with expert guidance.</p>
-            </div>
+          <motion.div variants={itemVariants} className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 text-center max-w-4xl mx-auto">
+            <motion.div whileHover={{ scale: 1.05 }} className="pro-card p-4 bg-white/80 backdrop-blur border border-orange-100 shadow-sm cursor-pointer hover:shadow-md transition-all">
+              <div className="text-3xl font-extrabold text-primary mb-1">500+</div>
+              <div className="text-xs font-bold text-slate-700 uppercase tracking-wider">Students Selected</div>
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.05 }} className="pro-card p-4 bg-white/80 backdrop-blur border border-orange-100 shadow-sm cursor-pointer hover:shadow-md transition-all">
+              <div className="text-3xl font-extrabold text-primary mb-1">20+</div>
+              <div className="text-xs font-bold text-slate-700 uppercase tracking-wider">Expert Faculty</div>
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.05 }} className="pro-card p-4 bg-white/80 backdrop-blur border border-orange-100 shadow-sm cursor-pointer hover:shadow-md transition-all">
+              <div className="text-3xl font-extrabold text-primary mb-1">100%</div>
+              <div className="text-xs font-bold text-slate-700 uppercase tracking-wider">Scholarships</div>
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.05 }} className="pro-card p-4 bg-white/80 backdrop-blur border border-orange-100 shadow-sm cursor-pointer hover:shadow-md transition-all">
+              <div className="text-3xl font-extrabold text-primary mb-1">Top</div>
+              <div className="text-xs font-bold text-slate-700 uppercase tracking-wider">Sainik/RIMC Results</div>
+            </motion.div>
           </motion.div>
         </motion.div>
       </div>

@@ -37,17 +37,21 @@ export default function Footer() {
           <div className="space-y-4">
             <h4 className="text-xl font-semibold text-slate-900 mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#programs" className="hover:text-primary transition-colors">Programs & Courses</Link></li>
-              <li><Link href="#features" className="hover:text-primary transition-colors">Why Choose Us?</Link></li>
-              <li><Link href="#seminar" className="hover:text-primary transition-colors">Upcoming Seminar</Link></li>
-              <li><Link href="#faculty" className="hover:text-primary transition-colors">Our Faculty</Link></li>
+              <li><Link href="/programs" className="hover:text-primary transition-colors">Programs & Courses</Link></li>
+              <li><Link href="/faculty" className="hover:text-primary transition-colors">Our Faculty</Link></li>
+              <li><Link href="/results" className="hover:text-primary transition-colors">Student Results</Link></li>
+              <li><Link href="/testimonials" className="hover:text-primary transition-colors">Testimonials</Link></li>
+              <li><Link href="/#seminar" className="hover:text-primary transition-colors">Upcoming Seminar</Link></li>
             </ul>
           </div>
 
         </div>
         
-        <div className="mt-12 pt-8 border-t border-slate-200 text-center text-sm text-slate-500 flex justify-center items-center">
+        <div className="mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
           <p>© 2026 Dhurandhar Defence & Fitness Academy. All rights reserved.</p>
+          <p>
+            Made by <a href="https://www.vhbuyio.in" target="_blank" rel="noopener noreferrer" className="font-bold text-primary hover:underline">VhBuyio</a>
+          </p>
         </div>
       </div>
     </footer>

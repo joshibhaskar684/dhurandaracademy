@@ -63,6 +63,17 @@ export default function FacultySection() {
           </motion.div>
 
         </div>
+
+        <motion.div 
+          className="mt-12 text-center"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+        >
+          <a href="/faculty" className="inline-block bg-primary hover:bg-orange-600 text-white font-bold py-3 px-8 rounded shadow-md transition-colors uppercase tracking-wide text-sm">
+            View All Counselling Faculty
+          </a>
+        </motion.div>
       </div>
     </section>
   );
