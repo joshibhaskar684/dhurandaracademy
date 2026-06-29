@@ -1,9 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
-import { PrismaClient } from '@prisma/client';
 import styles from '../Admin.module.css';
 
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 

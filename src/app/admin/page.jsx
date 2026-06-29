@@ -1,8 +1,7 @@
 import React from 'react';
-import { PrismaClient } from '@prisma/client';
 import styles from './Admin.module.css';
 
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 // Prevent static generation, always fetch live data
 export const dynamic = 'force-dynamic';
