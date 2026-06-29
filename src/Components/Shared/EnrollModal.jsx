@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import axios from 'axios';
 
 export const modalManager = {
   open: null
@@ -40,17 +41,27 @@ export default function EnrollModal() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus('submitting');
     
-    // Simulate API call
-    setTimeout(() => {
-      setStatus('success');
-      setTimeout(() => {
-        closeModal();
-      }, 2000);
-    }, 1000);
+    try {
+      // API call via axios
+      const response = await axios.post('/api/enroll', formData);
+      
+      if (response.status === 201) {
+        setStatus('success');
+        setTimeout(() => {
+          closeModal();
+        }, 2000);
+      } else {
+        console.error('Failed to submit enrollment');
+        setStatus('idle');
+      }
+    } catch (error) {
+      console.error('Enrollment error:', error);
+      setStatus('idle');
+    }
   };
 
   const closeModal = () => {

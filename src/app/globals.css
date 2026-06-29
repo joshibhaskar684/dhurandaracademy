@@ -51,6 +51,7 @@ body {
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
   scroll-behavior: smooth;
+   font-family: "Jost", sans-serif;
 }
 
 /* Base structural classes */
